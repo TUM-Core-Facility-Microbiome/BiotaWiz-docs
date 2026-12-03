@@ -11,6 +11,6 @@
 > - [Discussion](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz/discussions) to start a Discussion
 > - [Issues](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz/issues) to report a bug
 >
-> ### [The Tutorial and documentation of BiotaWiz and TACTIC](https://tum-core-facility-microbiome.github.io/BiotaWiz/)
+> ### [The Tutorial and Documentation of BiotaWiz and TACTIC](https://tum-core-facility-microbiome.github.io/BiotaWiz/)
 
 
