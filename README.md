@@ -12,5 +12,8 @@
 > - [Issues](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz/issues) to report a bug
 >
 > ### 👉👉👉 [The Tutorial and Documentation of BiotaWiz and TACTIC](https://tum-core-facility-microbiome.github.io/BiotaWiz/)
+>
+> ### [Latest BiotaWiz](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz/releases/latest)
+> ### [Latest TACTIC Pipeline](https://github.com/MPourjam/TACTIC-Pipeline/releases/)
 
 
