@@ -1,5 +1,5 @@
 Please visit
-* This repository has been moved to [BiotaWiz Github page](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz)
+* >NOTE: This repository has been moved to [BiotaWiz Github page](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz)
 * [Discussion](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz/discussions) to start a Discussion
 * [Issues](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz/issues) to report a bug
 
