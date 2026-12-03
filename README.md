@@ -7,8 +7,9 @@
 >
 > ### 👉 [github.com/TUM-Core-Facility-Microbiome/BiotaWiz](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz)
 > For submitting issues and discussions visit the links below:
-> [Discussion](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz/discussions) to start a Discussion
-> [Issues](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz/issues) to report a bug
+> 
+> - [Discussion](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz/discussions) to start a Discussion
+> - [Issues](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz/issues) to report a bug
 >
 > ### [The Tutorial and documentation of BiotaWiz and TACTIC](https://tum-core-facility-microbiome.github.io/BiotaWiz/)
 
